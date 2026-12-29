@@ -14,6 +14,18 @@
 #
 # $ git log --pretty=format:"%H # %cd%n# %s" $PGINDENTGITHASH -1 --date=iso
 
+3d2f2eb1664e5c823b66a063d2de9a9787970d42 # 2026-08-15 23:16:15 +0900
+# pgindent fix for commit 7b7c4a8dcc9
+
+b1aeda3ec939c2867e5c3eb4ee7e1bae4768503e # 2026-07-30 09:26:07 +0200
+# pgindent fix for 4ee0ccfd
+
+99e44c3181c779ae0f3539ba7f408661983fbf8e # 2026-06-29 15:27:44 -0400
+# Run pgperltidy
+
+3f815dd11374b54deb29228dc0040179864af828 # 2026-06-29 15:16:25 -0400
+# Sync typedefs.list with the buildfarm.
+
 bd57abbb1910e51e45761b59985745d094ae9e03 # 2026-06-04 10:15:37 -0500
 # Re-pgindent nodeModifyTable.c after commit 993a7aa0e4.
 
